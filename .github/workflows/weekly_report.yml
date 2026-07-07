@@ -37,5 +37,3 @@ jobs:
           name: weekly-health-reports
           path: outputs/weekly/
           retention-days: 90
-          
-      # Optional: Add step to email reports or upload to SharePoint here
