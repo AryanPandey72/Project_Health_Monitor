@@ -1,0 +1,6 @@
+openpyxl>=3.1.0
+python-pptx>=0.6.21
+groq>=0.4.0
+matplotlib>=3.7.0
+Jinja2>=3.1.0
+python-dotenv>=1.0.0
