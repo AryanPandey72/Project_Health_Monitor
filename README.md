@@ -22,7 +22,7 @@ The codebase is modularized to ensure maintainability:
 3. **AI Layer (`ai_reasoner.py`)**: Provides plain-English reasoning.
 4. **Presentation (`report_generator.py` / `presentation.py`)**: Handles formatting.
 
-If the Excel schema changes next year, only the Parser needs an update. If leadership wants a different scoring weight, only the Engine is touched.
+If the Excel schema changes next year, only the Parser needs an update. If leadership wants a different scoring weight, only the Engine is touched and no heavy changes are required.
 
 ---
 
